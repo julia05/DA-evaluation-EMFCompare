@@ -6,9 +6,5 @@
     <eStructuralFeatures xsi:type="ecore:EReference" name="project" upperBound="-1"
         eType="#//Project" containment="true"/>
   </eClassifiers>
-  <eClassifiers xsi:type="ecore:EClass" name="Project" instanceClassName="project">
-    <eStructuralFeatures xsi:type="ecore:EReference" name="component" upperBound="-1"
-        eType="#//InfrastructureComponent" containment="true"/>
-  </eClassifiers>
-  <eClassifiers xsi:type="ecore:EClass" name="InfrastructureComponent" instanceClassName="component"/>
+  <eClassifiers xsi:type="ecore:EClass" name="Project" instanceClassName="project"/>
 </ecore:EPackage>
