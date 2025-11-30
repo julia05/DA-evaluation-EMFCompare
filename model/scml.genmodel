@@ -14,7 +14,7 @@
       <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference scml.ecore#//SmartCity/category"/>
     </genClasses>
     <genClasses ecoreClass="scml.ecore#//Project">
-      <genFeatures notify="false" createChild="false" propertySortChoices="true" ecoreFeature="ecore:EReference scml.ecore#//Project/category"/>
+      <genFeatures notify="false" createChild="false" propertySortChoices="true" ecoreFeature="ecore:EReference scml.ecore#//Project/category11"/>
     </genClasses>
     <genClasses ecoreClass="scml.ecore#//Category">
       <genFeatures createChild="false" ecoreFeature="ecore:EAttribute scml.ecore#//Category/SDG"/>

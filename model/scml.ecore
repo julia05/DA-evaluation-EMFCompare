@@ -9,7 +9,8 @@
         eType="#//Category" containment="true"/>
   </eClassifiers>
   <eClassifiers xsi:type="ecore:EClass" name="Project" instanceClassName="project">
-    <eStructuralFeatures xsi:type="ecore:EReference" name="category" eType="#//Category"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="category11" lowerBound="1"
+        upperBound="-1" eType="#//Category"/>
   </eClassifiers>
   <eClassifiers xsi:type="ecore:EClass" name="Category" instanceClassName="category">
     <eStructuralFeatures xsi:type="ecore:EAttribute" name="SDG" lowerBound="1" upperBound="-1"
