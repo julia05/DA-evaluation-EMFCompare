@@ -5,7 +5,7 @@
     <semanticResources>scml.genmodel</semanticResources>
     <ownedViews xmi:type="viewpoint:DView" uid="_bbX9QM1wEfCO2rZ3mXRmeQ">
       <viewpoint xmi:type="description:Viewpoint" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']"/>
-      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_bc184M1wEfCO2rZ3mXRmeQ" name="scml" repPath="#_bcTxYM1wEfCO2rZ3mXRmeQ" changeId="1765232884164">
+      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_bc184M1wEfCO2rZ3mXRmeQ" name="scml" repPath="#_bcTxYM1wEfCO2rZ3mXRmeQ" changeId="1765233233417">
         <description xmi:type="description_1:DiagramDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']"/>
         <target xmi:type="ecore:EPackage" href="scml.ecore#/"/>
       </ownedRepresentationDescriptors>
@@ -63,12 +63,12 @@
           <labelColor xmi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='black']"/>
           <color xmi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='black']"/>
         </computedStyleDescriptions>
-        <computedStyleDescriptions xmi:type="style:EdgeStyleDescription" xmi:id="_7IX6gM1wEfCO2rZ3mXRmeQ" sourceArrow="FillDiamond" routingStyle="manhattan">
+        <computedStyleDescriptions xmi:type="style:EdgeStyleDescription" xmi:id="_-bzjUNSFEfC_7qy0Km48nA" sourceArrow="FillDiamond" routingStyle="manhattan">
           <strokeColor xmi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='black']"/>
-          <centerLabelStyleDescription xmi:type="style:CenterLabelStyleDescription" xmi:id="_7IX6gc1wEfCO2rZ3mXRmeQ" showIcon="false" labelExpression="service:render">
+          <centerLabelStyleDescription xmi:type="style:CenterLabelStyleDescription" xmi:id="_-bzjUdSFEfC_7qy0Km48nA" showIcon="false" labelExpression="service:render">
             <labelColor xmi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='black']"/>
           </centerLabelStyleDescription>
-          <endLabelStyleDescription xmi:type="style:EndLabelStyleDescription" xmi:id="_7IX6gs1wEfCO2rZ3mXRmeQ" labelSize="6" showIcon="false" labelExpression="service:eKeysLabel">
+          <endLabelStyleDescription xmi:type="style:EndLabelStyleDescription" xmi:id="_-bzjUtSFEfC_7qy0Km48nA" labelSize="6" showIcon="false" labelExpression="service:eKeysLabel">
             <labelColor xmi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='dark_blue']"/>
           </endLabelStyleDescription>
         </computedStyleDescriptions>
@@ -77,7 +77,7 @@
     <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_pfTLAM1wEfCO2rZ3mXRmeQ" name="SmartCity" tooltipText="" outgoingEdges="_7IVeQM1wEfCO2rZ3mXRmeQ" width="12" height="10">
       <target xmi:type="ecore:EClass" href="scml.ecore#//SmartCity"/>
       <semanticElements xmi:type="ecore:EClass" href="scml.ecore#//SmartCity"/>
-      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_sv9qgc1wEfCO2rZ3mXRmeQ" borderSize="1" borderSizeComputationExpression="1" backgroundStyle="Liquid" foregroundColor="255,252,216">
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_-bxuIdSFEfC_7qy0Km48nA" borderSize="1" borderSizeComputationExpression="1" backgroundStyle="Liquid" foregroundColor="255,252,216">
         <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@containerMappings[name='EC%20EClass']/@style"/>
       </ownedStyle>
       <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@containerMappings[name='EC%20EClass']"/>
@@ -98,14 +98,12 @@
       </ownedStyle>
       <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@containerMappings[name='EC%20EClass']"/>
     </ownedDiagramElements>
-    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_7IVeQM1wEfCO2rZ3mXRmeQ" name="[0..*] project" sourceNode="_pfTLAM1wEfCO2rZ3mXRmeQ" targetNode="_p8y_UM1wEfCO2rZ3mXRmeQ">
-      <target xmi:type="ecore:EReference" href="scml.ecore#//SmartCity/project"/>
-      <semanticElements xmi:type="ecore:EReference" href="scml.ecore#//SmartCity/project"/>
-      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_7Ibk4M1wEfCO2rZ3mXRmeQ" description="_7IX6gM1wEfCO2rZ3mXRmeQ" sourceArrow="FillDiamond" routingStyle="manhattan" strokeColor="0,0,0">
-        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_7IcL8c1wEfCO2rZ3mXRmeQ" showIcon="false"/>
-        <endLabelStyle xmi:type="diagram:EndLabelStyle" uid="_7IcL8M1wEfCO2rZ3mXRmeQ" showIcon="false" labelColor="39,76,114">
-          <customFeatures>labelSize</customFeatures>
-        </endLabelStyle>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_7IVeQM1wEfCO2rZ3mXRmeQ" name="[0..*] projectdrafts" sourceNode="_pfTLAM1wEfCO2rZ3mXRmeQ" targetNode="_p8y_UM1wEfCO2rZ3mXRmeQ">
+      <target xmi:type="ecore:EReference" href="scml.ecore#//SmartCity/projectdrafts"/>
+      <semanticElements xmi:type="ecore:EReference" href="scml.ecore#//SmartCity/projectdrafts"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_-b0KYNSFEfC_7qy0Km48nA" description="_-bzjUNSFEfC_7qy0Km48nA" sourceArrow="FillDiamond" routingStyle="manhattan" strokeColor="0,0,0">
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_-b0KYtSFEfC_7qy0Km48nA" showIcon="false"/>
+        <endLabelStyle xmi:type="diagram:EndLabelStyle" uid="_-b0KYdSFEfC_7qy0Km48nA" labelSize="6" showIcon="false" labelColor="39,76,114"/>
       </ownedStyle>
       <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@edgeMappings[name='EC_EReference']"/>
     </ownedDiagramElements>
