@@ -5,7 +5,7 @@
     <semanticResources>scml.genmodel</semanticResources>
     <ownedViews xmi:type="viewpoint:DView" uid="_bbX9QM1wEfCO2rZ3mXRmeQ">
       <viewpoint xmi:type="description:Viewpoint" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']"/>
-      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_bc184M1wEfCO2rZ3mXRmeQ" name="scml" repPath="#_bcTxYM1wEfCO2rZ3mXRmeQ" changeId="1765386139112">
+      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_bc184M1wEfCO2rZ3mXRmeQ" name="scml" repPath="#_bcTxYM1wEfCO2rZ3mXRmeQ" changeId="1765386523025">
         <description xmi:type="description_1:DiagramDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']"/>
         <target xmi:type="ecore:EPackage" href="scml.ecore#/"/>
       </ownedRepresentationDescriptors>
@@ -101,9 +101,9 @@
         <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@containerMappings[name='EC%20EClass']/@style"/>
       </ownedStyle>
       <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@containerMappings[name='EC%20EClass']"/>
-      <ownedElements xmi:type="diagram:DNodeListElement" uid="_q47QYM1wEfCO2rZ3mXRmeQ" name="SDG : EInt" tooltipText="">
-        <target xmi:type="ecore:EAttribute" href="scml.ecore#//Category/SDG"/>
-        <semanticElements xmi:type="ecore:EAttribute" href="scml.ecore#//Category/SDG"/>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_q47QYM1wEfCO2rZ3mXRmeQ" name="sdg : EInt" tooltipText="">
+        <target xmi:type="ecore:EAttribute" href="scml.ecore#//Category/sdg"/>
+        <semanticElements xmi:type="ecore:EAttribute" href="scml.ecore#//Category/sdg"/>
         <ownedStyle xmi:type="diagram:BundledImage" uid="_yKlgIc1wEfCO2rZ3mXRmeQ" labelAlignment="LEFT" description="_tOq_wM1wEfCO2rZ3mXRmeQ">
           <labelFormat>bold</labelFormat>
         </ownedStyle>
