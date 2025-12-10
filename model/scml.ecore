@@ -11,6 +11,7 @@
         eType="#//SDG"/>
   </eClassifiers>
   <eClassifiers xsi:type="ecore:EEnum" name="SDG" instanceClassName="sdg">
-    <eLiterals name="CLEAN WATER"/>
+    <eLiterals name="EDUCATION"/>
+    <eLiterals name="CLEAN WATER" value="1"/>
   </eClassifiers>
 </ecore:EPackage>

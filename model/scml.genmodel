@@ -10,6 +10,7 @@
   <genPackages prefix="Scml" disposableProviderFactory="true" ecorePackage="scml.ecore#/">
     <genEnums typeSafeEnumCompatible="false" ecoreEnum="scml.ecore#//SDG">
       <genEnumLiterals ecoreEnumLiteral="scml.ecore#//SDG/CLEAN%20WATER"/>
+      <genEnumLiterals ecoreEnumLiteral="scml.ecore#//SDG/EDUCATION"/>
     </genEnums>
     <genClasses ecoreClass="scml.ecore#//SmartCity">
       <genFeatures createChild="false" ecoreFeature="ecore:EAttribute scml.ecore#//SmartCity/name"/>
