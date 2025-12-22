@@ -8,6 +8,7 @@
   <foreignModel>scml.ecore</foreignModel>
   <testsDirectory xsi:nil="true"/>
   <genPackages prefix="Scml" disposableProviderFactory="true" ecorePackage="scml.ecore#/">
+    <genClasses ecoreClass="scml.ecore#//ZProject"/>
     <genClasses ecoreClass="scml.ecore#//SmartCity">
       <genFeatures createChild="false" ecoreFeature="ecore:EAttribute scml.ecore#//SmartCity/name"/>
     </genClasses>
