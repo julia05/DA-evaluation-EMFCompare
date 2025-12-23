@@ -5,7 +5,7 @@
     <semanticResources>scml.genmodel</semanticResources>
     <ownedViews xmi:type="viewpoint:DView" uid="_bbX9QM1wEfCO2rZ3mXRmeQ">
       <viewpoint xmi:type="description:Viewpoint" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']"/>
-      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_bc184M1wEfCO2rZ3mXRmeQ" name="scml" repPath="#_bcTxYM1wEfCO2rZ3mXRmeQ" changeId="1766526349869">
+      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_bc184M1wEfCO2rZ3mXRmeQ" name="scml" repPath="#_bcTxYM1wEfCO2rZ3mXRmeQ" changeId="1766530271191">
         <description xmi:type="description_1:DiagramDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']"/>
         <target xmi:type="ecore:EPackage" href="scml.ecore#/"/>
       </ownedRepresentationDescriptors>
@@ -110,7 +110,7 @@
         <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@containerMappings[name='EC%20EClass']/@subNodeMappings[name='EC%20EAttribute']"/>
       </ownedElements>
     </ownedDiagramElements>
-    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_7n1dsM1wEfCO2rZ3mXRmeQ" name="[0..*] category" sourceNode="_pfTLAM1wEfCO2rZ3mXRmeQ" targetNode="_qP5hgM1wEfCO2rZ3mXRmeQ">
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_7n1dsM1wEfCO2rZ3mXRmeQ" name="[0..5] category" sourceNode="_pfTLAM1wEfCO2rZ3mXRmeQ" targetNode="_qP5hgM1wEfCO2rZ3mXRmeQ">
       <target xmi:type="ecore:EReference" href="scml.ecore#//SmartCity/category"/>
       <semanticElements xmi:type="ecore:EReference" href="scml.ecore#//SmartCity/category"/>
       <ownedStyle xmi:type="diagram:EdgeStyle" uid="_7n2r0M1wEfCO2rZ3mXRmeQ" description="_7IX6gM1wEfCO2rZ3mXRmeQ" sourceArrow="FillDiamond" routingStyle="manhattan" strokeColor="0,0,0">
