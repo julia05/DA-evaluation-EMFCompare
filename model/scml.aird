@@ -5,7 +5,7 @@
     <semanticResources>scml.genmodel</semanticResources>
     <ownedViews xmi:type="viewpoint:DView" uid="_bbX9QM1wEfCO2rZ3mXRmeQ">
       <viewpoint xmi:type="description:Viewpoint" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']"/>
-      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_bc184M1wEfCO2rZ3mXRmeQ" name="scml" repPath="#_bcTxYM1wEfCO2rZ3mXRmeQ" changeId="1764454536995">
+      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_bc184M1wEfCO2rZ3mXRmeQ" name="scml" repPath="#_bcTxYM1wEfCO2rZ3mXRmeQ" changeId="1766520618545">
         <description xmi:type="description_1:DiagramDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']"/>
         <target xmi:type="ecore:EPackage" href="scml.ecore#/"/>
       </ownedRepresentationDescriptors>
@@ -48,6 +48,15 @@
           </children>
           <styles xmi:type="notation:ShapeStyle" xmi:id="_qP9L4c1wEfCO2rZ3mXRmeQ" fontName="Fira Sans" fontHeight="8"/>
           <layoutConstraint xmi:type="notation:Bounds" xmi:id="_qP9L4s1wEfCO2rZ3mXRmeQ" x="636" y="144" width="120" height="100"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_Xt3FkOA7EfCn7Y4vRZfnSA" type="2003" element="_XtbnwOA7EfCn7Y4vRZfnSA">
+          <children xmi:type="notation:Node" xmi:id="_Xt6v8OA7EfCn7Y4vRZfnSA" type="5007"/>
+          <children xmi:type="notation:Node" xmi:id="_Xt6v8eA7EfCn7Y4vRZfnSA" type="7004">
+            <styles xmi:type="notation:SortingStyle" xmi:id="_Xt6v8uA7EfCn7Y4vRZfnSA"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_Xt6v8-A7EfCn7Y4vRZfnSA"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_Xt3FkeA7EfCn7Y4vRZfnSA" fontName="Fira Sans" fontHeight="8"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Xt3FkuA7EfCn7Y4vRZfnSA" x="780" y="336" width="120" height="100"/>
         </children>
         <styles xmi:type="notation:DiagramStyle" xmi:id="_bdKF8s1wEfCO2rZ3mXRmeQ"/>
         <edges xmi:type="notation:Edge" xmi:id="_7InLEM1wEfCO2rZ3mXRmeQ" type="4001" element="_7IVeQM1wEfCO2rZ3mXRmeQ" source="_pfpwUM1wEfCO2rZ3mXRmeQ" target="_p867IM1wEfCO2rZ3mXRmeQ">
@@ -164,6 +173,14 @@
         </endLabelStyle>
       </ownedStyle>
       <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@edgeMappings[name='EC_EReference']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_XtbnwOA7EfCn7Y4vRZfnSA" name="ALocation" tooltipText="" width="12" height="10">
+      <target xmi:type="ecore:EClass" href="scml.ecore#//ALocation"/>
+      <semanticElements xmi:type="ecore:EClass" href="scml.ecore#//ALocation"/>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_XteEAOA7EfCn7Y4vRZfnSA" borderSize="1" borderSizeComputationExpression="1" backgroundStyle="Liquid" foregroundColor="255,252,216">
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@containerMappings[name='EC%20EClass']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@containerMappings[name='EC%20EClass']"/>
     </ownedDiagramElements>
     <description xmi:type="description_1:DiagramDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']"/>
     <filterVariableHistory xmi:type="diagram:FilterVariableHistory" uid="_bcohgM1wEfCO2rZ3mXRmeQ"/>

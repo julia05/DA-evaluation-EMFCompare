@@ -12,6 +12,7 @@
       <genFeatures createChild="false" ecoreFeature="ecore:EAttribute scml.ecore#//Category/SDG"/>
     </genClasses>
     <genClasses ecoreClass="scml.ecore#//Project"/>
+    <genClasses ecoreClass="scml.ecore#//ALocation"/>
     <genClasses ecoreClass="scml.ecore#//SmartCity">
       <genFeatures createChild="false" ecoreFeature="ecore:EAttribute scml.ecore#//SmartCity/name"/>
       <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference scml.ecore#//SmartCity/project"/>
