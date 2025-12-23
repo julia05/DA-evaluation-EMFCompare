@@ -5,7 +5,7 @@
     <semanticResources>scml.genmodel</semanticResources>
     <ownedViews xmi:type="viewpoint:DView" uid="_bbX9QM1wEfCO2rZ3mXRmeQ">
       <viewpoint xmi:type="description:Viewpoint" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']"/>
-      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_bc184M1wEfCO2rZ3mXRmeQ" name="scml" repPath="#_bcTxYM1wEfCO2rZ3mXRmeQ" changeId="1764454536995">
+      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_bc184M1wEfCO2rZ3mXRmeQ" name="scml" repPath="#_bcTxYM1wEfCO2rZ3mXRmeQ" changeId="1766522443694">
         <description xmi:type="description_1:DiagramDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']"/>
         <target xmi:type="ecore:EPackage" href="scml.ecore#/"/>
       </ownedRepresentationDescriptors>
