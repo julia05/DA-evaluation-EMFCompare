@@ -4,7 +4,8 @@
     modelDirectory="/scml/src-gen" creationIcons="false" editDirectory="/scml.edit/src-gen"
     editorDirectory="/scml.editor/src-gen" modelPluginID="scml" modelName="Scml" rootExtendsClass="org.eclipse.emf.ecore.impl.MinimalEObjectImpl$Container"
     codeFormatting="true" importerID="org.eclipse.emf.importer.ecore" complianceLevel="21.0"
-    copyrightFields="false" operationReflection="true" importOrganizing="true">
+    copyrightFields="false" usedGenPackages="#//scml/newPackage1" operationReflection="true"
+    importOrganizing="true">
   <foreignModel>scml.ecore</foreignModel>
   <testsDirectory xsi:nil="true"/>
   <genPackages prefix="Scml" disposableProviderFactory="true" ecorePackage="scml.ecore#/">
@@ -14,10 +15,12 @@
         <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference scml.ecore#//newPackage1/SmartCity/project"/>
         <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference scml.ecore#//newPackage1/SmartCity/category"/>
       </genClasses>
-      <genClasses ecoreClass="scml.ecore#//newPackage1/Category">
-        <genFeatures createChild="false" ecoreFeature="ecore:EAttribute scml.ecore#//newPackage1/Category/SDG"/>
-      </genClasses>
       <genClasses ecoreClass="scml.ecore#//newPackage1/Project"/>
+    </nestedGenPackages>
+    <nestedGenPackages prefix="NewPackage2" disposableProviderFactory="true" ecorePackage="scml.ecore#//newPackage3">
+      <genClasses ecoreClass="scml.ecore#//newPackage3/Category">
+        <genFeatures createChild="false" ecoreFeature="ecore:EAttribute scml.ecore#//newPackage3/Category/SDG"/>
+      </genClasses>
     </nestedGenPackages>
   </genPackages>
 </genmodel:GenModel>
