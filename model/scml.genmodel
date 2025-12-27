@@ -11,7 +11,6 @@
     <genClasses ecoreClass="scml.ecore#//SmartCity">
       <genFeatures createChild="false" ecoreFeature="ecore:EAttribute scml.ecore#//SmartCity/name"/>
       <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference scml.ecore#//SmartCity/project"/>
-      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference scml.ecore#//SmartCity/category"/>
     </genClasses>
     <genClasses ecoreClass="scml.ecore#//Project">
       <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference scml.ecore#//Project/omponent"/>
@@ -19,6 +18,8 @@
     <genClasses ecoreClass="scml.ecore#//Category">
       <genFeatures createChild="false" ecoreFeature="ecore:EAttribute scml.ecore#//Category/SDG"/>
     </genClasses>
-    <genClasses ecoreClass="scml.ecore#//InfrastructureComponent"/>
+    <genClasses ecoreClass="scml.ecore#//InfrastructureComponent">
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference scml.ecore#//InfrastructureComponent/category"/>
+    </genClasses>
   </genPackages>
 </genmodel:GenModel>
