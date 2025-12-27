@@ -5,7 +5,7 @@
     <semanticResources>scml.genmodel</semanticResources>
     <ownedViews xmi:type="viewpoint:DView" uid="_bbX9QM1wEfCO2rZ3mXRmeQ">
       <viewpoint xmi:type="description:Viewpoint" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']"/>
-      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_bc184M1wEfCO2rZ3mXRmeQ" name="scml" repPath="#_bcTxYM1wEfCO2rZ3mXRmeQ" changeId="1766870293526">
+      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_bc184M1wEfCO2rZ3mXRmeQ" name="scml" repPath="#_bcTxYM1wEfCO2rZ3mXRmeQ" changeId="1766873048039">
         <description xmi:type="description_1:DiagramDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']"/>
         <target xmi:type="ecore:EPackage" href="scml.ecore#/"/>
       </ownedRepresentationDescriptors>
@@ -80,17 +80,17 @@
         </edges>
         <edges xmi:type="notation:Edge" xmi:id="_TbbLgONmEfCknZ8crQDO9A" type="4001" element="_TbOXMONmEfCknZ8crQDO9A" source="_COjP0ONmEfCknZ8crQDO9A" target="_COjP0ONmEfCknZ8crQDO9A">
           <children xmi:type="notation:Node" xmi:id="_TbbykONmEfCknZ8crQDO9A" type="6001">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_TbbykeNmEfCknZ8crQDO9A" y="-10"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_TbbykeNmEfCknZ8crQDO9A" x="21" y="-10"/>
           </children>
           <children xmi:type="notation:Node" xmi:id="_TbbykuNmEfCknZ8crQDO9A" type="6002">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Tbbyk-NmEfCknZ8crQDO9A" y="10"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Tbbyk-NmEfCknZ8crQDO9A" x="6" y="2"/>
           </children>
           <children xmi:type="notation:Node" xmi:id="_TbbylONmEfCknZ8crQDO9A" type="6003">
-            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_TbbyleNmEfCknZ8crQDO9A" y="10"/>
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_TbbyleNmEfCknZ8crQDO9A" x="12" y="3"/>
           </children>
           <styles xmi:type="notation:ConnectorStyle" xmi:id="_TbbLgeNmEfCknZ8crQDO9A" routing="Rectilinear"/>
           <styles xmi:type="notation:FontStyle" xmi:id="_TbbLguNmEfCknZ8crQDO9A" fontColor="7490599" fontName="Fira Sans" fontHeight="8"/>
-          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_TbbLg-NmEfCknZ8crQDO9A" points="[183, 14, 183, 1]$[221, 14, 221, 1]$[221, 102, 221, 89]$[90, 102, 90, 89]$[90, 62, 90, 49]"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_TbbLg-NmEfCknZ8crQDO9A" points="[181, 36, 181, 23]$[228, 36, 228, 23]$[228, 84, 228, 71]$[90, 84, 90, 71]$[90, 62, 90, 49]"/>
           <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_TbdAsONmEfCknZ8crQDO9A" id="(0.0,0.3673469387755102)"/>
           <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_TbdAseNmEfCknZ8crQDO9A" id="(0.0,0.5)"/>
         </edges>
