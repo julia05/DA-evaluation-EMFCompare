@@ -10,5 +10,9 @@
     <eStructuralFeatures xsi:type="ecore:EReference" name="component" upperBound="-1"
         eType="#//InfrastructureComponent" containment="true"/>
   </eClassifiers>
-  <eClassifiers xsi:type="ecore:EClass" name="InfrastructureComponent"/>
+  <eClassifiers xsi:type="ecore:EClass" name="InfrastructureComponent">
+    <eStructuralFeatures xsi:type="ecore:EReference" name="y" upperBound="-1" eType="#//InfrastructureComponent"
+        containment="true"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="x" eType="#//InfrastructureComponent"/>
+  </eClassifiers>
 </ecore:EPackage>
