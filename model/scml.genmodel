@@ -10,12 +10,12 @@
   <genPackages prefix="Scml" disposableProviderFactory="true" ecorePackage="scml.ecore#/">
     <genClasses ecoreClass="scml.ecore#//SmartCity">
       <genFeatures createChild="false" ecoreFeature="ecore:EAttribute scml.ecore#//SmartCity/name"/>
-      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference scml.ecore#//SmartCity/project"/>
       <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference scml.ecore#//SmartCity/category"/>
     </genClasses>
     <genClasses ecoreClass="scml.ecore#//Project"/>
     <genClasses ecoreClass="scml.ecore#//Category">
       <genFeatures createChild="false" ecoreFeature="ecore:EAttribute scml.ecore#//Category/SDG"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference scml.ecore#//Category/project"/>
     </genClasses>
   </genPackages>
 </genmodel:GenModel>
