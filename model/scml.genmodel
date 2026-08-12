@@ -11,7 +11,6 @@
     <genClasses ecoreClass="scml.ecore#//SmartCity">
       <genFeatures createChild="false" ecoreFeature="ecore:EAttribute scml.ecore#//SmartCity/name"/>
     </genClasses>
-    <genClasses ecoreClass="scml.ecore#//Category"/>
     <genClasses ecoreClass="scml.ecore#//Project"/>
     <genClasses ecoreClass="scml.ecore#//InfrastructureComponent"/>
   </genPackages>

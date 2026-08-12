@@ -5,7 +5,7 @@
     <semanticResources>scml.genmodel</semanticResources>
     <ownedViews xmi:type="viewpoint:DView" uid="_bbX9QM1wEfCO2rZ3mXRmeQ">
       <viewpoint xmi:type="description:Viewpoint" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']"/>
-      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_bc184M1wEfCO2rZ3mXRmeQ" name="scml" repPath="#_bcTxYM1wEfCO2rZ3mXRmeQ" changeId="1786544006078">
+      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_bc184M1wEfCO2rZ3mXRmeQ" name="scml" repPath="#_bcTxYM1wEfCO2rZ3mXRmeQ" changeId="1786544235132">
         <description xmi:type="description_1:DiagramDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']"/>
         <target xmi:type="ecore:EPackage" href="scml.ecore#/"/>
       </ownedRepresentationDescriptors>
@@ -26,15 +26,6 @@
           </children>
           <styles xmi:type="notation:ShapeStyle" xmi:id="_pfpwUc1wEfCO2rZ3mXRmeQ" fontName="Fira Sans" fontHeight="8"/>
           <layoutConstraint xmi:type="notation:Bounds" xmi:id="_pfpwUs1wEfCO2rZ3mXRmeQ" x="288" y="120" width="120" height="100"/>
-        </children>
-        <children xmi:type="notation:Node" xmi:id="_mQ5TEJZXEfGnrZIi0B7v8A" type="2003" element="_mQ0akJZXEfGnrZIi0B7v8A">
-          <children xmi:type="notation:Node" xmi:id="_mQ5TE5ZXEfGnrZIi0B7v8A" type="5007"/>
-          <children xmi:type="notation:Node" xmi:id="_mQ56IJZXEfGnrZIi0B7v8A" type="7004">
-            <styles xmi:type="notation:SortingStyle" xmi:id="_mQ56IZZXEfGnrZIi0B7v8A"/>
-            <styles xmi:type="notation:FilteringStyle" xmi:id="_mQ56IpZXEfGnrZIi0B7v8A"/>
-          </children>
-          <styles xmi:type="notation:ShapeStyle" xmi:id="_mQ5TEZZXEfGnrZIi0B7v8A" fontName="DejaVu Sans" fontHeight="8"/>
-          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_mQ5TEpZXEfGnrZIi0B7v8A" x="684" y="121" width="120" height="100"/>
         </children>
         <children xmi:type="notation:Node" xmi:id="_mxjJEJZXEfGnrZIi0B7v8A" type="2003" element="_mxb0UJZXEfGnrZIi0B7v8A">
           <children xmi:type="notation:Node" xmi:id="_mxjwIJZXEfGnrZIi0B7v8A" type="5007"/>
@@ -82,14 +73,6 @@
         </ownedStyle>
         <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@containerMappings[name='EC%20EClass']/@subNodeMappings[name='EC%20EAttribute']"/>
       </ownedElements>
-    </ownedDiagramElements>
-    <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_mQ0akJZXEfGnrZIi0B7v8A" name="Category" tooltipText="" width="12" height="10">
-      <target xmi:type="ecore:EClass" href="scml.ecore#//Category"/>
-      <semanticElements xmi:type="ecore:EClass" href="scml.ecore#//Category"/>
-      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_mQ1BoJZXEfGnrZIi0B7v8A" borderSize="1" borderSizeComputationExpression="1" backgroundStyle="Liquid" foregroundColor="255,252,216">
-        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@containerMappings[name='EC%20EClass']/@style"/>
-      </ownedStyle>
-      <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/org.eclipse.emf.ecoretools.design/description/ecore.odesign#//@ownedViewpoints[name='Design']/@ownedRepresentations[name='Entities']/@defaultLayer/@containerMappings[name='EC%20EClass']"/>
     </ownedDiagramElements>
     <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_mxb0UJZXEfGnrZIi0B7v8A" name="Project" tooltipText="" width="12" height="10">
       <target xmi:type="ecore:EClass" href="scml.ecore#//Project"/>
