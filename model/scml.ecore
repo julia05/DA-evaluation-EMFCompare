@@ -3,14 +3,33 @@
     xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" name="scml" nsURI="http://www.example.org/scml" nsPrefix="scml">
   <eClassifiers xsi:type="ecore:EClass" name="SmartCity" instanceClassName="smartcity">
     <eStructuralFeatures xsi:type="ecore:EAttribute" name="name" lowerBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
-    <eStructuralFeatures xsi:type="ecore:EReference" name="project" upperBound="-1"
-        eType="#//Project" containment="true"/>
-    <eStructuralFeatures xsi:type="ecore:EReference" name="category" upperBound="-1"
-        eType="#//Category" containment="true"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="projects" lowerBound="1"
+        upperBound="-1" eType="#//Project" containment="true"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="categories" lowerBound="1"
+        upperBound="-1" eType="#//Category" containment="true"/>
   </eClassifiers>
-  <eClassifiers xsi:type="ecore:EClass" name="Project" instanceClassName="project"/>
+  <eClassifiers xsi:type="ecore:EClass" name="Project" instanceClassName="project">
+    <eStructuralFeatures xsi:type="ecore:EReference" name="categories" upperBound="-1"
+        eType="#//Category"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="components" lowerBound="1"
+        upperBound="-1" eType="#//InfrastructureComponent" containment="true"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="name" lowerBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+  </eClassifiers>
   <eClassifiers xsi:type="ecore:EClass" name="Category" instanceClassName="category">
     <eStructuralFeatures xsi:type="ecore:EAttribute" name="SDG" lowerBound="1" upperBound="-1"
         eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EInt"/>
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="name" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
   </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="InfrastructureComponent" abstract="true"
+      interface="true">
+    <eStructuralFeatures xsi:type="ecore:EAttribute" name="name" lowerBound="1" eType="ecore:EDataType http://www.eclipse.org/emf/2002/Ecore#//EString"/>
+    <eStructuralFeatures xsi:type="ecore:EReference" name="child_infrastructure_components"
+        upperBound="-1" eType="#//InfrastructureComponent" containment="true"/>
+  </eClassifiers>
+  <eClassifiers xsi:type="ecore:EClass" name="BuildingComponent" instanceClassName="InfrastructureComponent"
+      eSuperTypes="#//InfrastructureComponent"/>
+  <eClassifiers xsi:type="ecore:EClass" name="EnvironmentComponent" instanceClassName="InfrastructureComponent"
+      eSuperTypes="#//InfrastructureComponent"/>
+  <eClassifiers xsi:type="ecore:EClass" name="TrasportationComponent" instanceClassName="InfrastructureComponent"
+      eSuperTypes="#//InfrastructureComponent"/>
 </ecore:EPackage>

@@ -10,12 +10,24 @@
   <genPackages prefix="Scml" disposableProviderFactory="true" ecorePackage="scml.ecore#/">
     <genClasses ecoreClass="scml.ecore#//SmartCity">
       <genFeatures createChild="false" ecoreFeature="ecore:EAttribute scml.ecore#//SmartCity/name"/>
-      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference scml.ecore#//SmartCity/project"/>
-      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference scml.ecore#//SmartCity/category"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference scml.ecore#//SmartCity/projects"/>
+      <genFeatures property="None" children="true" createChild="true" ecoreFeature="ecore:EReference scml.ecore#//SmartCity/categories"/>
     </genClasses>
-    <genClasses ecoreClass="scml.ecore#//Project"/>
+    <genClasses ecoreClass="scml.ecore#//Project">
+      <genFeatures notify="false" createChild="false" propertySortChoices="true" ecoreFeature="ecore:EReference scml.ecore#//Project/categories"/>
+      <genFeatures children="true" createChild="true" propertySortChoices="true" ecoreFeature="ecore:EReference scml.ecore#//Project/components"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute scml.ecore#//Project/name"/>
+    </genClasses>
     <genClasses ecoreClass="scml.ecore#//Category">
       <genFeatures createChild="false" ecoreFeature="ecore:EAttribute scml.ecore#//Category/SDG"/>
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute scml.ecore#//Category/name"/>
     </genClasses>
+    <genClasses image="false" ecoreClass="scml.ecore#//InfrastructureComponent">
+      <genFeatures createChild="false" ecoreFeature="ecore:EAttribute scml.ecore#//InfrastructureComponent/name"/>
+      <genFeatures children="true" createChild="true" propertySortChoices="true" ecoreFeature="ecore:EReference scml.ecore#//InfrastructureComponent/child_infrastructure_components"/>
+    </genClasses>
+    <genClasses ecoreClass="scml.ecore#//BuildingComponent"/>
+    <genClasses ecoreClass="scml.ecore#//EnvironmentComponent"/>
+    <genClasses ecoreClass="scml.ecore#//TrasportationComponent"/>
   </genPackages>
 </genmodel:GenModel>
